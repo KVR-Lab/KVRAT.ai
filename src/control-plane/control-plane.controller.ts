@@ -97,4 +97,10 @@ export class ControlPlaneController {
     return this.controlPlane.openProject(body.name);
   }
 
+
+  @Post('run')
+  run(@Body() body: { command?: unknown; type?: string; payload?: unknown; file?: string; content?: string }) {
+    const command = body?.command !== undefined ? body.command : body;
+    return this.controlPlane.runCommand(command);
+  }
 }

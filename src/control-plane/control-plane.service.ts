@@ -1,9 +1,11 @@
-﻿import { Injectable } from '@nestjs/common';
+import { Injectable, Optional } from '@nestjs/common';
 
 import { exec } from "child_process";
 
 import { promisify } from "util";
 import { BrainService } from "../brain/brain.service";
+import { PlannerService } from "../planner/planner.service";
+import { ExecutorService } from "../executor/executor.service";
 
 
 const execAsync = promisify(exec);
@@ -15,6 +17,11 @@ const execAsync = promisify(exec);
 @Injectable()
 
 export class ControlPlaneService {
+  constructor(
+    @Optional() private readonly planner?: PlannerService,
+    @Optional() private readonly executor?: ExecutorService,
+  ) {}
+
 
 
 
@@ -826,4 +833,24 @@ async openProject(name: string) {
 
 
 
- }   
+ 
+  async runCommand(command: unknown) {
+    if (!this.planner || !this.executor) {
+      return {
+        ok: false,
+        error: "Planner or Executor not attached to ControlPlaneService",
+      };
+    }
+
+    const plan = this.planner.plan(command);
+    const execution = await this.executor.execute(plan);
+
+    return {
+      ok: true,
+      engine: "KVR-Core",
+      planId: plan.id,
+      plan,
+      execution,
+    };
+  }
+}
