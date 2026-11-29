@@ -1,8 +1,15 @@
-import { Injectable } from "@nestjs/common";
+import { Injectable, Optional } from "@nestjs/common";
+import { KernelService } from "../kernel/kernel.service";
 
 @Injectable()
 export class ControlCenterService {
+  constructor(
+    @Optional() private readonly kernelService?: KernelService,
+  ) {}
+
   getStatus() {
+    const provider = (process.env.KVR_LLM_PROVIDER ?? "").trim() || "unconfigured";
+
     return {
       system: {
         name: "KVR-Core",
@@ -14,7 +21,14 @@ export class ControlCenterService {
         loop: "active",
         planner: "ready",
         executor: "ready",
-        llmProvider: (process.env.KVR_LLM_PROVIDER ?? "").trim() || "unconfigured",
+        llmProvider: provider,
+      },
+
+      kernel: this.kernelService ? this.kernelService.getSnapshot() : {
+        kernel: "KVR-Core",
+        status: "standalone",
+        workspace: process.cwd(),
+        llmProvider: provider,
       },
 
       projects: [
