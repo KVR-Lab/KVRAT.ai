@@ -172,13 +172,13 @@ export default function HomePage() {
       </form>
     </section>
     <footer className="site-footer"><a className="brand brand-footer" href="#top"><span className="brand-word">KVRAT<span>.ai</span><small>Business Network</small></span><span className="brand-symbol">K</span></a><p>KVRAT.ai · منظومة رقمية للتجارة وسلاسل الإمداد تحت إشراف K.V.R.</p><a href="#top">العودة إلى الأعلى ↑</a><small>© {new Date().getFullYear()} KVRAT.ai · جميع الحقوق محفوظة</small>
-<div style="margin-top:14px;font-weight:800">تابعنا - اعرف عننا:</div>
-<div style="margin-top:8px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-<a href="https://www.facebook.com/share/1Kps1kjdgD/" target="_blank" style="background:#1877F2;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">فيسبوك - للمستخدمين</a>
-<a href="https://www.facebook.com/share/1Dj1Gh8eYT/" target="_blank" style="background:#0A0A0A;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">فيسبوك - للموردين والتجار</a>
-<a href="https://wa.me/201115665655" target="_blank" style="background:#25D366;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">واتساب</a>
-<a href="https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-" target="_blank" style="background:#FF0000;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">يوتيوب</a>
-<a href="https://www.linkedin.com/in/ehab-shabaan-063756454" target="_blank" style="background:#0A66C2;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">لينكدإن</a>
+<div style={{marginTop: '14px', fontWeight: '800'}}>تابعنا - اعرف عننا:</div>
+<div style={{marginTop: '8px', display: 'flex', gap: '10px', justifyContent: 'center', flexWrap: 'wrap'}}>
+<a href="https://www.facebook.com/share/1Kps1kjdgD/" target="_blank" style={{background: '#1877F2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للمستخدمين</a>
+<a href="https://www.facebook.com/share/1Dj1Gh8eYT/" target="_blank" style={{background: '#0A0A0A', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للموردين والتجار</a>
+<a href="https://wa.me/201115665655" target="_blank" style={{background: '#25D366', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>واتساب</a>
+<a href="https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-" target="_blank" style={{background: '#FF0000', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>يوتيوب</a>
+<a href="https://www.linkedin.com/in/ehab-shabaan-063756454" target="_blank" style={{background: '#0A66C2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>لينكدإن</a>
 </div>
 
 </footer>
