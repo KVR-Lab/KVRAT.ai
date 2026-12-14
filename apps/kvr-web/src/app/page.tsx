@@ -40,7 +40,21 @@ export default function HomePage() {
     finally { setIsSubmitting(false); }
   }
   return <main id="top">
-    <header className="site-header">
+    
+<style>{`
+@media (max-width: 720px){
+  html, body{overflow-x:hidden !important; max-width:100vw !important;}
+  *{box-sizing:border-box !important;}
+  .hero, .section, .site-header, .site-footer{max-width:100vw !important; overflow:hidden !important; padding-left:14px !important; padding-right:14px !important;}
+  /* الدواير والكروت الطايرة - هي اللي بتعمل المساحة الفاضية */
+  .visual-orbit, .float-card, .hero-visual{max-width:100% !important; overflow:hidden !important;}
+  .float-card{position:static !important; transform:none !important; margin:8px 0 !important;}
+  .visual-core{transform:scale(0.85) !important;}
+  img, video{max-width:100% !important; height:auto !important;}
+}
+`}</style>
+
+      <header className="site-header">
       <a className="header-cta" href="/academy">ادخل الموقع - الأكاديمية <span>←</span></a><a className="header-cta" href="#register">انضم كمورد <span>←</span></a>
       <a className="brand" href="#top" aria-label="KVRAT.ai الصفحة الرئيسية"><span className="brand-word">KVRAT<span>.ai</span><small>منظومة أعمال مترابطة</small></span><span className="brand-symbol">K</span></a>
     </header>
