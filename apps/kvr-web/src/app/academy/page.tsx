@@ -25,7 +25,7 @@ export default function AcademyPage() {
       <header style={{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'14px 16px',borderBottom:'1px solid #DCE2E9',maxWidth:1200,margin:'auto'}}>
         <a href="/" style={{background:'#0A0A0A',color:'#fff',padding:'10px 16px',borderRadius:12,textDecoration:'none',fontWeight:800}}>انضم إلى KVRAT ←</a>
         <nav style={{display:'flex',gap:14,fontSize:13,fontWeight:700,flexWrap:'wrap'}}><a href="/">الرئيسية</a><a href="#paths">المسارات التعليمية</a><a href="#library">مكتبة المعرفة</a><a href="#guides">الأدلة الإرشادية</a><a href="#videos">الفيديوهات التعليمية</a><a href="#faq">الأسئلة الشائعة</a></nav>
-        <div><div style={{fontWeight:900,fontSize:22}}><img src="/kvrat-logo.svg" alt="KVRAT.ai" style={{height:36,width:"auto",verticalAlign:"middle"}} /></div><div style={{fontSize:11}}>منظومة أعمال مترابطة</div><div style={{fontSize:11}}>● تحت إشراف وإدارة K.V.R الدولية</div></div>
+        <div><div style={{fontWeight:900,fontSize:22}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span></div><div style={{fontSize:11}}>منظومة أعمال مترابطة</div><div style={{fontSize:11}}>● تحت إشراف وإدارة K.V.R الدولية</div></div>
       </header>
       <section style={{padding:'28px 18px',textAlign:'center',maxWidth:800,margin:'auto'}}>
         <div style={{fontSize:12,fontWeight:800,color:'#00A8CC'}}>KVRAT.AI LEARNING CENTER</div>
