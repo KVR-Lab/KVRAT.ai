@@ -22,6 +22,20 @@ export default function AcademyPage() {
   const h2 = {fontSize:26,fontWeight:900,textAlign:'center' as const};
   return (
     <main dir="rtl" style={{fontFamily:'Cairo, sans-serif',background:'#F8FAFC',color:'#0A0A0A',lineHeight:1.8}}>
+      
+<style>{`
+@media (max-width: 720px){
+  /* هيدر الأكاديمية - سطرين */
+  header{flex-direction:column !important; align-items:flex-start !important; gap:8px !important; padding:12px !important; overflow:hidden !important;}
+  /* اللوجو - سطر لوحده - كامل */
+  header > div{order:1 !important; width:100% !important; flex:none !important; min-width:0 !important;} header nav{order:2 !important;}
+  header > div div{font-size:20px !important; white-space:nowrap !important;}
+  /* المنيو - سطر واحد - بيتحرك */
+  header nav, header > div:last-child, header div[style*="flex"]{display:flex !important; flex-wrap:nowrap !important; overflow-x:auto !important; width:100% !important; gap:14px !important; padding-bottom:4px !important; scrollbar-width:none !important;}
+  header nav a, header a{white-space:nowrap !important; font-size:13px !important; flex-shrink:0 !important;}
+}
+`}</style>
+
       <header style={{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'14px 16px',borderBottom:'1px solid #DCE2E9',maxWidth:1200,margin:'auto'}}>
         <nav style={{display:'flex',gap:14,fontSize:13,fontWeight:700,flexWrap:'wrap'}}><a href="/">الرئيسية</a><a href="#paths">المسارات التعليمية</a><a href="#library">مكتبة المعرفة</a><a href="#guides">الأدلة الإرشادية</a><a href="#videos">الفيديوهات التعليمية</a><a href="#faq">الأسئلة الشائعة</a></nav>
         <div><div style={{fontWeight:900,fontSize:22}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span></div><div style={{fontSize:11}}>منظومة أعمال مترابطة</div><div style={{fontSize:11}}>● تحت إشراف وإدارة K.V.R الدولية</div></div>

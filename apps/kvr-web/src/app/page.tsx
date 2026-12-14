@@ -71,6 +71,21 @@ export default function HomePage() {
 }
 `}</style>
 
+      
+<style>{`
+@media (max-width: 720px){
+  .site-header{display:flex !important; flex-wrap:wrap !important; direction:rtl !important; overflow:hidden !important; padding:10px 12px !important;}
+  /* اللوجو - انجليزي - مايتقصش */
+  .site-header .brand{direction:ltr !important; flex:0 0 auto !important; max-width:100% !important; display:flex !important; align-items:center !important; gap:8px !important;}
+  .site-header .brand-word{direction:ltr !important; white-space:nowrap !important; overflow:visible !important; font-size:18px !important;}
+  .site-header .brand-word small{display:block !important; font-size:10px !important; white-space:nowrap !important;}
+  .site-header .brand-symbol{flex-shrink:0 !important; width:36px !important; height:36px !important; font-size:20px !important;}
+  /* الزرارين - سطر تاني كامل - مش شريط مقصوص */
+  .site-header .header-cta{order:3 !important; width:100% !important; display:flex !important; gap:8px !important; margin-top:8px !important;}
+  .site-header .header-cta a{flex:1 !important; white-space:nowrap !important; font-size:12px !important; padding:9px 4px !important; text-align:center !important;}
+}
+`}</style>
+
       <header className="site-header">
       <a className="header-cta" href="/academy">ادخل الموقع - الأكاديمية <span>←</span></a><a className="header-cta" href="#register">انضم كمورد <span>←</span></a>
       <a className="brand" href="#top" aria-label="KVRAT.ai الصفحة الرئيسية"><span className="brand-word">KVRAT<span>.ai</span><small>منظومة أعمال مترابطة</small></span><span className="brand-symbol">K</span></a>
