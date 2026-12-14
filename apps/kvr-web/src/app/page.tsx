@@ -42,7 +42,7 @@ export default function HomePage() {
   return <main id="top">
     <header className="site-header">
       <a className="header-cta" href="/academy">ادخل الموقع - الأكاديمية <span>←</span></a><a className="header-cta" href="#register">انضم كمورد <span>←</span></a>
-      <a className="brand" href="#top" aria-label="KVRAT.ai الصفحة الرئيسية"><span className="brand-word">KVRAT<span>.ai</span><small>منظومة أعمال مترابطة</small></span><span className="brand-symbol">K</span></a>
+      <a className="brand" href="#top" aria-label="KVRAT.ai الصفحة الرئيسية"><img src="/kvrat-logo.svg" alt="KVRAT.ai" style={{height:36,width:"auto"}} /><span className="brand-word" style={{display:"none"}}>KVRAT<span>.ai</span><small>منظومة أعمال مترابطة</small></span><span className="brand-symbol">K</span></a>
     </header>
     <section className="hero">
       <div className="hero-copy">
@@ -117,6 +117,6 @@ export default function HomePage() {
         <p className="form-footnote">تُرسل البيانات إلى خادم KVRAT.ai وتُحفظ فقط إذا نجح الاتصال بقاعدة البيانات. لا تُدخل معلومات حساسة غير مطلوبة.</p>
       </form>
     </section>
-    <footer className="site-footer"><a className="brand brand-footer" href="#top"><span className="brand-word">KVRAT<span>.ai</span><small>Business Network</small></span><span className="brand-symbol">K</span></a><p>KVRAT.ai · منظومة رقمية للتجارة وسلاسل الإمداد تحت إشراف K.V.R.</p><a href="#top">العودة إلى الأعلى ↑</a><small>© {new Date().getFullYear()} KVRAT.ai · جميع الحقوق محفوظة</small></footer>
+    <footer className="site-footer"><a className="brand brand-footer" href="#top"><img src="/kvrat-logo.svg" alt="KVRAT.ai" style={{height:36,width:"auto"}} /><span className="brand-word" style={{display:"none"}}>KVRAT<span>.ai</span><small>Business Network</small></span><span className="brand-symbol">K</span></a><p>KVRAT.ai · منظومة رقمية للتجارة وسلاسل الإمداد تحت إشراف K.V.R.</p><a href="#top">العودة إلى الأعلى ↑</a><small>© {new Date().getFullYear()} KVRAT.ai · جميع الحقوق محفوظة</small></footer>
   </main>;
 }

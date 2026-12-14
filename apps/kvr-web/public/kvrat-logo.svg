@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68" role="img" aria-labelledby="title">
-  <title id="title">KVRAT</title>
-  <rect width="280" height="68" rx="12" fill="#ffffff"/>
-  <text x="140" y="49" text-anchor="middle" fill="#38BDF8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="1.5">KVRAT</text>
+  <title id="title">KVRAT.ai</title>
+  <rect width="280" height="68" rx="12" fill="#F8FAFC"/>
+  <text x="28" y="48" fill="#0A0A0A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="1">KVRAT</text>
+  <circle cx="238" cy="46" r="6" fill="#FF6B00"/>
+  <text x="248" y="48" fill="#0A0A0A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">ai</text>
 </svg>
