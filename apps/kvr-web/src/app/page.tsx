@@ -41,7 +41,7 @@ export default function HomePage() {
   }
   return <main id="top">
     <header className="site-header">
-      <a className="header-cta" href="#register">انضم كمورد <span>←</span></a>
+      <a className="header-cta" href="/academy">ادخل الموقع - الأكاديمية <span>←</span></a><a className="header-cta" href="#register">انضم كمورد <span>←</span></a>
       <a className="brand" href="#top" aria-label="KVRAT.ai الصفحة الرئيسية"><span className="brand-word">KVRAT<span>.ai</span><small>منظومة أعمال مترابطة</small></span><span className="brand-symbol">K</span></a>
     </header>
     <section className="hero">
@@ -50,7 +50,7 @@ export default function HomePage() {
         <p className="hero-brand">KVRAT.ai</p>
         <h1>نربط الأسواق<br/>ونمكّن التجارة.</h1>
         <p className="hero-lead">شبكة رقمية تربط المصانع والموردين والتجار بالمنتجات والفرص التجارية. نبدأ من السوق المصري، ونبني تجربة أكثر وضوحًا لإدارة التوريد والتجارة بين الشركات والعملاء.</p>
-        <div className="hero-actions"><a className="button button-primary" href="#register">سجّل شركتك الآن <span>←</span></a><a className="button button-secondary" href="#how-it-works">اكتشف آلية العمل</a></div>
+        <div className="hero-actions"><a className="button button-primary" href="#register">سجّل شركتك الآن <span>←</span></a><a className="button button-secondary" href="#how-it-works">اكتشف آلية العمل</a><a className="button button-secondary" href="/academy">ادخل الأكاديمية - الموقع ←</a></div>
         <div className="hero-points"><span><i>✓</i> تسجيل أولي سريع</span><span><i>✓</i> شبكة موردين ومنتجات</span><span><i>✓</i> توسع مرحلي</span></div>
       </div>
       <div className="hero-visual" aria-label="تصور بصري لمنظومة KVRAT.ai">
