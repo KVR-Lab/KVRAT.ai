@@ -62,13 +62,13 @@ export default function AcademyPage() {
       <section style={{maxWidth:1200,margin:'auto',padding:'22px 16px'}}><h2 style={h2}>ابدأ رحلتك في ثلاث خطوات.</h2><div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))',gap:12,marginTop:14}}><div style={card}><h3>1. انضم</h3><p>أنشئ حسابك وحدد نوع نشاطك داخل منظومة KVRAT.ai.</p></div><div style={card}><h3>2. تعلّم</h3><p>اختر المسار التعليمي المناسب وتعرف على الأدوات والخدمات.</p></div><div style={card}><h3>3. انطلق</h3><p>ابدأ استخدام خدمات المنظومة وتطوير أعمالك.</p></div></div></section>
       <section id="faq" style={{maxWidth:1200,margin:'auto',padding:'22px 16px'}}><h2 style={h2}>الأسئلة الشائعة</h2>{faq.map(f=>(<div key={f[0]} style={{...card,marginTop:10}}><h3>{f[0]}</h3><p>{f[1]}</p></div>))}</section>
       <footer style={{background:'#FFFFFF',color:'#0A0A0A',border:'1px solid #DCE2E9',padding:22,textAlign:'center',fontSize:13}}><div style={{fontWeight:900,fontSize:20}}>KVRAT.ai</div><div>منظومة أعمال مترابطة - نربط الأسواق ونمكّن التجارة.</div><div style={{marginTop:10}}>روابط المنظومة: الرئيسية · المصانع والموردون · العملاء · المنتجات · الخدمات اللوجستية · الأكاديمية · مركز المساعدة<br/>روابط الأكاديمية: المسارات التعليمية · مكتبة المعرفة · الأدلة الإرشادية · الفيديوهات · الأسئلة الشائعة</div><div style={{marginTop:10}}>تحت إشراف وإدارة K.V.R الدولية.<br/>KVRAT.ai — روابط أفضل بين أعمال قطاع التعبئة والتغليف.<br/>© KVRAT.ai. جميع الحقوق محفوظة.</div><div style={{marginTop:8,fontSize:12,color:'#CBD5E1'}}>ملاحظة: المحتوى أعلاه هو النص التحريري المقترح للصفحة، وليس ادعاءً بأن جميع الدورات أو الفيديوهات أو الخدمات متاحة بالفعل. تظهر الدروس المنشورة فقط، مع حالة واضحة للمحتوى قيد الإعداد.</div>
-<div style="margin-top:14px;font-weight:800">تابعنا - اعرف عننا:</div>
-<div style="margin-top:8px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-<a href="https://www.facebook.com/share/1Kps1kjdgD/" target="_blank" style="background:#1877F2;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">فيسبوك - للمستخدمين</a>
-<a href="https://www.facebook.com/share/1Dj1Gh8eYT/" target="_blank" style="background:#0A0A0A;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">فيسبوك - للموردين والتجار</a>
-<a href="https://wa.me/201115665655" target="_blank" style="background:#25D366;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">واتساب</a>
-<a href="https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-" target="_blank" style="background:#FF0000;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">يوتيوب</a>
-<a href="https://www.linkedin.com/in/ehab-shabaan-063756454" target="_blank" style="background:#0A66C2;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700">لينكدإن</a>
+<div style={{marginTop: '14px', fontWeight: '800'}}>تابعنا - اعرف عننا:</div>
+<div style={{marginTop: '8px', display: 'flex', gap: '10px', justifyContent: 'center', flexWrap: 'wrap'}}>
+<a href="https://www.facebook.com/share/1Kps1kjdgD/" target="_blank" style={{background: '#1877F2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للمستخدمين</a>
+<a href="https://www.facebook.com/share/1Dj1Gh8eYT/" target="_blank" style={{background: '#0A0A0A', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للموردين والتجار</a>
+<a href="https://wa.me/201115665655" target="_blank" style={{background: '#25D366', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>واتساب</a>
+<a href="https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-" target="_blank" style={{background: '#FF0000', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>يوتيوب</a>
+<a href="https://www.linkedin.com/in/ehab-shabaan-063756454" target="_blank" style={{background: '#0A66C2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>لينكدإن</a>
 </div>
 
 </footer>
