@@ -3,7 +3,7 @@ import { useState } from "react";
 export default function ChatPage() {
   const [msg, setMsg] = useState("");
   const [msgs, setMsgs] = useState([{ from: "kfruto", text: "اهلا! انا كفروتو = K.V.R. صور منتجك + اكتب الكمية، وانا هحلل: الابعاد + الخامة المقترحة + المورد المقترح." }]);
-  function send(text) {
+  function send(text: string) {
     if (text.trim().length === 0) return;
     setMsgs((m) => [...m, { from: "you", text }, { from: "kfruto", text: "وصلني امرك: " + text + " - جاري التوزيع على الوكلاء. هعرض عليك النتيجة للموافقة قبل التنفيذ." }]);
     setMsg("");
