@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 export default function DashboardPage() {
-  const [suppliers, setSuppliers] = useState([]);
+  const [suppliers, setSuppliers] = useState<Array<{ name?: string; company?: string; phone?: string; email?: string; city?: string; status?: string }>>([]);
   const [loading, setLoading] = useState(true);
   useEffect(() => {
     fetch("/api/suppliers").then(r => r.json()).then(d => {
