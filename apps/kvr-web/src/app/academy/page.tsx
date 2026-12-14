@@ -36,9 +36,12 @@ export default function AcademyPage() {
 }
 `}</style>
 
-      <header style={{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'14px 16px',borderBottom:'1px solid #DCE2E9',maxWidth:1200,margin:'auto'}}>
-        <nav style={{display:'flex',gap:14,fontSize:13,fontWeight:700,flexWrap:'wrap'}}><a href="/academy">الرئيسية</a><a href="#paths">المسارات التعليمية</a><a href="#library">مكتبة المعرفة</a><a href="#guides">الأدلة الإرشادية</a><a href="#videos">الفيديوهات التعليمية</a><a href="#faq">الأسئلة الشائعة</a></nav><a href="/academy/register" style={{background:"#0A0A0A",color:"#fff",padding:"10px 16px",borderRadius:12,textDecoration:"none",fontWeight:800,whiteSpace:"nowrap"}}>سجّل الآن ←</a>
-        <div><div style={{fontWeight:900,fontSize:22}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span></div><div style={{fontSize:11}}>منظومة أعمال مترابطة</div><div style={{fontSize:11}}>● تحت إشراف وإدارة K.V.R الدولية</div></div>
+      <header className="site-head">
+        <div className="site-head-top">
+          <a href="/academy" style={{textDecoration:'none',color:'#0A0A0A'}}><div style={{fontWeight:900,fontSize:22,lineHeight:1}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span></div><div style={{fontSize:11,color:'#60656F'}}>منظومة أعمال مترابطة</div></a>
+          <a href="/academy/register" style={{background:"#0A0A0A",color:"#fff",padding:"10px 16px",borderRadius:12,textDecoration:"none",fontWeight:800,whiteSpace:"nowrap",fontSize:14}}>سجّل الآن ←</a>
+        </div>
+        <nav className="site-head-nav"><a href="/academy">الرئيسية</a><a href="#paths">المسارات التعليمية</a><a href="#library">مكتبة المعرفة</a><a href="#guides">الأدلة الإرشادية</a><a href="#videos">الفيديوهات التعليمية</a><a href="#faq">الأسئلة الشائعة</a></nav>
       </header>
       <section style={{padding:'28px 18px',textAlign:'center',maxWidth:800,margin:'auto'}}>
         <div style={{fontSize:12,fontWeight:800,color:'#00A8CC'}}>KVRAT.AI LEARNING CENTER</div>
@@ -46,6 +49,11 @@ export default function AcademyPage() {
         <p>اكتشف كيف تعمل منظومة KVRAT.ai، وتعلم إدارة المنتجات والموردين والمشتريات والخدمات اللوجستية من خلال مركز تعليمي يجمع المعرفة والأدوات والإرشادات في مكان واحد.</p>
         <p>نساعد المصانع والموردين والتجار والعملاء على فهم التجارة الرقمية، والاستفادة من فرص التعاون داخل شبكة أعمال مترابطة.</p>
         <p style={{fontSize:13,marginTop:10}}>✓ تعلم خطوة بخطوة &nbsp; ✓ أدلة عملية للأعمال &nbsp; ✓ مسارات للموردين والعملاء &nbsp; ✓ معرفة التجارة والخدمات اللوجستية</p>
+        <div style={{display:'flex',gap:10,justifyContent:'center',flexWrap:'wrap',marginTop:16}}>
+          <a href="#paths" style={{background:"#0A0A0A",color:"#fff",padding:"12px 20px",borderRadius:12,textDecoration:"none",fontWeight:800}}>ابدأ التعلم ←</a>
+          <a href="/academy/register" style={{background:"#fff",color:"#0A0A0A",border:"1px solid #DCE2E9",padding:"12px 20px",borderRadius:12,textDecoration:"none",fontWeight:800}}>سجّل الآن</a>
+        </div>
+        <div style={{marginTop:16,fontSize:13,fontWeight:700,color:"#60656F"}}>مصنع · مورّد · موزّع · مشتري · خدمات لوجستية</div>
       </section>
       <section style={{background:'#F5F7FA',padding:'22px 16px'}}><div style={{maxWidth:1200,margin:'auto'}}><div style={{fontSize:12,fontWeight:800,color:'#00A8CC',textAlign:'center'}}>KNOWLEDGE & EDUCATION</div><h2 style={h2}>المعرفة التي تساعدك على النمو.</h2><p style={{textAlign:'center',color:'#60656F'}}>أكاديمية KVRAT.ai هي مركز تعليمي مخصص لمساعدة جميع أطراف منظومة التجارة والصناعة على فهم الأدوات والخدمات والعمليات الرقمية. سواء كنت مصنعاً أو مورداً أو موزعاً أو مشترياً أو مقدم خدمات لوجستية، ستجد محتوى تعليمياً يساعدك على فهم خطوات العمل وتطوير طريقة إدارة نشاطك التجاري.</p><div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))',gap:12,marginTop:14}}><div style={card}><h3>1. تعلّم</h3><p>تعرف على المنظومة وخدماتها من خلال أدلة ودروس منظمة.</p></div><div style={card}><h3>2. طبّق</h3><p>افهم خطوات التسجيل وإدارة المنتجات والطلبات والتعاملات التجارية.</p></div><div style={card}><h3>3. تطوّر</h3><p>اكتسب المعرفة اللازمة لتوسيع أعمالك والاستفادة من فرص السوق.</p></div></div></div></section>
       <section id="paths" style={{maxWidth:1200,margin:'auto',padding:'22px 16px'}}><div style={{fontSize:12,fontWeight:800,color:'#00A8CC',textAlign:'center'}}>LEARNING PATHS</div><h2 style={h2}>اختر المسار المناسب لأعمالك.</h2><p style={{textAlign:'center',color:'#60656F'}}>محتوى تعليمي منظم حسب طبيعة عملك ودورك داخل منظومة KVRAT.ai.</p><div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(300px,1fr))',gap:12,marginTop:14}}>{paths.map(p=>(<div key={p.title} style={card}><div style={{fontSize:28}}>{p.icon}</div><h3>{p.title}</h3><ul>{p.items.map(i=><li key={i}>{i}</li>)}</ul><a href="#library" style={{color:'#0A0A0A',fontWeight:800}}>{p.btn}</a></div>))}</div></section>
