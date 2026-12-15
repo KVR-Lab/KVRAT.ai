@@ -41,62 +41,25 @@ export default function HomePage() {
   }
   return <main id="top">
     
-<style>{`
-@media (max-width: 720px){
-  html, body{overflow-x:hidden !important; max-width:100vw !important;}
-  *{box-sizing:border-box !important;}
-  .hero, .section, .site-header, .site-footer{max-width:100vw !important; overflow:hidden !important; padding-left:14px !important; padding-right:14px !important;}
-  /* الدواير والكروت الطايرة - هي اللي بتعمل المساحة الفاضية */
-  .visual-orbit, .float-card, .hero-visual{max-width:100% !important; overflow:hidden !important;}
-  .float-card{position:static !important; transform:none !important; margin:8px 0 !important;}
-  .visual-core{transform:scale(0.85) !important;}
-  img, video{max-width:100% !important; height:auto !important;}
-}
-`}</style>
+
 
       
-<style>{`
-@media (max-width: 720px){
-  .site-header{display:flex !important; flex-wrap:wrap !important; align-items:center !important; gap:8px !important; padding:10px 12px !important;}
-  /* اللوجو يظهر - مايتقطعش */
-  .site-header .brand{order:1 !important; flex:1 1 auto !important; min-width:0 !important;}
-  .site-header .brand img, .site-header .brand-word{font-size:18px !important;}
-  /* الزرارين فوق - صغيرين - سطر واحد */
-  .site-header .header-cta{order:2 !important; display:flex !important; gap:6px !important; width:100% !important;}
-  .site-header .header-cta a, .site-header .header-cta button{flex:1 !important; white-space:nowrap !important; font-size:12px !important; padding:8px 6px !important; text-align:center !important;}
-  /* زرار الأكاديمية بالذات - أصغر */
-  .site-header a[href*="academy"]{font-size:12px !important; padding:8px 6px !important;}
-  /* زرار الهيرو تحت - سطر واحد */
-  .hero-actions a{white-space:nowrap !important; font-size:13px !important; padding:10px 8px !important;}
-}
-`}</style>
+
 
       
-<style>{`
-@media (max-width: 720px){
-  .site-header{display:flex !important; flex-wrap:wrap !important; direction:rtl !important; overflow:hidden !important; padding:10px 12px !important;}
-  /* اللوجو - انجليزي - مايتقصش */
-  .site-header .brand{direction:ltr !important; flex:0 0 auto !important; max-width:100% !important; display:flex !important; align-items:center !important; gap:8px !important;}
-  .site-header .brand-word{direction:ltr !important; white-space:nowrap !important; overflow:visible !important; font-size:18px !important;}
-  .site-header .brand-word small{display:block !important; font-size:10px !important; white-space:nowrap !important;}
-  .site-header .brand-symbol{flex-shrink:0 !important; width:36px !important; height:36px !important; font-size:20px !important;}
-  /* الزرارين - سطر تاني كامل - مش شريط مقصوص */
-  .site-header .header-cta{order:3 !important; width:100% !important; display:flex !important; gap:8px !important; margin-top:8px !important;}
-  .site-header .header-cta a{flex:1 !important; white-space:nowrap !important; font-size:12px !important; padding:9px 4px !important; text-align:center !important;}
-}
-`}</style>
+
 
       
-<style>{`
-@media (max-width: 720px){
-  .site-header .brand-word small{display:none !important;}
-  .site-header .brand{max-width:60% !important;}
-}
-`}</style>
 
-      <header className="site-header">
-      <a className="header-cta" href="/academy">ادخل الموقع - الأكاديمية <span>←</span></a><a className="header-cta" href="#register">انضم كمورد <span>←</span></a>
-      <a className="brand" href="#top" aria-label="KVRAT.ai الصفحة الرئيسية"><span className="brand-word">KVRAT<span>.ai</span><small>منظومة أعمال مترابطة</small></span><span className="brand-symbol">K</span></a>
+
+      <header style={{background:'#fff',borderBottom:'1px solid #DCE2E9',position:'sticky',top:0,zIndex:50}}>
+      <div style={{maxWidth:1200,margin:'auto',padding:'12px 16px',display:'flex',alignItems:'center',justifyContent:'space-between',gap:12}}>
+        <a href="#top" style={{textDecoration:'none',color:'#0A0A0A',fontWeight:900,fontSize:22,whiteSpace:'nowrap'}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span><small style={{display:'block',fontSize:11,fontWeight:600,color:'#60656F'}}>منظومة أعمال مترابطة</small></a>
+        <a href="/academy" style={{background:'#0A0A0A',color:'#fff',textDecoration:'none',padding:'10px 16px',borderRadius:20,fontWeight:800,fontSize:14,whiteSpace:'nowrap'}}>ادخل الأكاديمية ←</a>
+      </div>
+      <div style={{maxWidth:1200,margin:'auto',padding:'0 16px 12px',display:'flex',gap:8,justifyContent:'center'}}>
+        <a href="#register" style={{background:'#FF6B00',color:'#fff',textDecoration:'none',padding:'10px 16px',borderRadius:20,fontWeight:800,fontSize:14,whiteSpace:'nowrap'}}>انضم كمورد ←</a>
+      </div>
     </header>
     <section className="hero">
       <div className="hero-copy">
@@ -104,7 +67,7 @@ export default function HomePage() {
         <p className="hero-brand">KVRAT.ai</p>
         <h1>نربط الأسواق<br/>ونمكّن التجارة.</h1>
         <p className="hero-lead">شبكة رقمية تربط المصانع والموردين والتجار بالمنتجات والفرص التجارية. نبدأ من السوق المصري، ونبني تجربة أكثر وضوحًا لإدارة التوريد والتجارة بين الشركات والعملاء.</p>
-        <div className="hero-actions"><a className="button button-primary" href="#register">سجّل شركتك الآن <span>←</span></a><a className="button button-secondary" href="#how-it-works">اكتشف آلية العمل</a><a className="button button-secondary" href="/academy">ادخل الأكاديمية - الموقع ←</a></div>
+        <div className="hero-actions"><a className="button button-primary" href="#register">سجّل شركتك الآن <span>←</span></a><a className="button button-secondary" href="#how-it-works">اكتشف آلية العمل</a></div>
         <div className="hero-points"><span><i>✓</i> تسجيل أولي سريع</span><span><i>✓</i> شبكة موردين ومنتجات</span><span><i>✓</i> توسع مرحلي</span></div>
       </div>
       <div className="hero-visual" aria-label="تصور بصري لمنظومة KVRAT.ai">
@@ -177,7 +140,7 @@ export default function HomePage() {
 <a href="https://www.facebook.com/share/1Kps1kjdgD/" target="_blank" style={{background: '#1877F2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للمستخدمين</a>
 <a href="https://www.facebook.com/share/1Dj1Gh8eYT/" target="_blank" style={{background: '#0A0A0A', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للموردين والتجار</a>
 <a href="https://wa.me/201115665655" target="_blank" style={{background: '#25D366', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>واتساب</a>
-<a href="https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-" target="_blank" style={{background: '#FF0000', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>يوتيوب</a>
+<a href="https://www.youtube.com/@KVRATai" target="_blank" style={{background: '#FF0000', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>يوتيوب</a>
 <a href="https://www.linkedin.com/in/ehab-shabaan-063756454" target="_blank" style={{background: '#0A66C2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>لينكدإن</a>
 </div>
 
