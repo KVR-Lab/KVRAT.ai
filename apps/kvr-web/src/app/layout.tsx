@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import SiteHeader from '../components/SiteHeader';
 
 export const metadata: Metadata = {
   title: 'Nail Golden & KVRAT.ai | منظومة التجارة وسلاسل الإمداد',
@@ -14,6 +15,7 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl">
       <body className="bg-white text-gray-900 antialiased selection:bg-sky-100 selection:text-sky-900">
+        <SiteHeader />
         {children}
       </body>
     </html>
