@@ -10,6 +10,6 @@
 - فيسبوك - للمستخدمين (أخبار التطبيق): https://www.facebook.com/share/1Kps1kjdgD/
 - فيسبوك - للموردين والتجار: https://www.facebook.com/share/1Dj1Gh8eYT/
 - واتساب: https://wa.me/201115665655
-- يوتيوب (مصنع كفرات مريم - هتتعدل بعدين): https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-
+- يوتيوب (مصنع كفرات مريم - هتتعدل بعدين): https://www.youtube.com/@KVRATai
 - لينكدإن: https://www.linkedin.com/in/ehab-shabaan-063756454
 - انستجرام: (لسه - ابعته لما تجهز)

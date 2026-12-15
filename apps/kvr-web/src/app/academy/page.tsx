@@ -36,13 +36,7 @@ export default function AcademyPage() {
 }
 `}</style>
 
-      <header className="site-head">
-        <div className="site-head-top">
-          <a href="/academy" style={{textDecoration:'none',color:'#0A0A0A'}}><div style={{fontWeight:900,fontSize:22,lineHeight:1}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span></div><div style={{fontSize:11,color:'#60656F'}}>منظومة أعمال مترابطة</div></a>
-          <a href="/academy/register" style={{background:"#0A0A0A",color:"#fff",padding:"10px 16px",borderRadius:12,textDecoration:"none",fontWeight:800,whiteSpace:"nowrap",fontSize:14}}>سجّل الآن ←</a>
-        </div>
-        <nav className="site-head-nav"><a href="/academy">الرئيسية</a><a href="#paths">المسارات التعليمية</a><a href="#library">مكتبة المعرفة</a><a href="#guides">الأدلة الإرشادية</a><a href="#videos">الفيديوهات التعليمية</a><a href="#faq">الأسئلة الشائعة</a></nav>
-      </header>
+      
       <section style={{padding:'28px 18px',textAlign:'center',maxWidth:800,margin:'auto'}}>
         <div style={{fontSize:12,fontWeight:800,color:'#00A8CC'}}>KVRAT.AI LEARNING CENTER</div>
         <h1 style={{fontSize:36,fontWeight:900}}>تعلّم التجارة.<br/>وطوّر أعمالك.</h1>
@@ -67,7 +61,7 @@ export default function AcademyPage() {
 <a href="https://www.facebook.com/share/1Kps1kjdgD/" target="_blank" style={{background: '#1877F2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للمستخدمين</a>
 <a href="https://www.facebook.com/share/1Dj1Gh8eYT/" target="_blank" style={{background: '#0A0A0A', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>فيسبوك - للموردين والتجار</a>
 <a href="https://wa.me/201115665655" target="_blank" style={{background: '#25D366', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>واتساب</a>
-<a href="https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-" target="_blank" style={{background: '#FF0000', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>يوتيوب</a>
+<a href="https://www.youtube.com/@KVRATai" target="_blank" style={{background: '#FF0000', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>يوتيوب</a>
 <a href="https://www.linkedin.com/in/ehab-shabaan-063756454" target="_blank" style={{background: '#0A66C2', color: '#fff', padding: '8px 14px', borderRadius: '20px', textDecoration: 'none', fontWeight: '700'}}>لينكدإن</a>
 </div>
 

@@ -5,7 +5,7 @@ export const LINKS = {
   facebookUsers: "https://www.facebook.com/share/1Kps1kjdgD/",
   facebookSuppliers: "https://www.facebook.com/share/1Dj1Gh8eYT/",
   whatsapp: "https://wa.me/201115665655",
-  youtube: "https://youtube.com/@mas572?si=2dDUyVX_CO4tL8i-",
+  youtube: "https://www.youtube.com/@KVRATai",
   linkedin: "https://www.linkedin.com/in/ehab-shabaan-063756454",
   instagram: "",
 } as const;

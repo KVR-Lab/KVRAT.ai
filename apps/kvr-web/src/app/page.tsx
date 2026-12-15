@@ -52,15 +52,7 @@ export default function HomePage() {
       
 
 
-      <header style={{background:'#fff',borderBottom:'1px solid #DCE2E9',position:'sticky',top:0,zIndex:50}}>
-      <div style={{maxWidth:1200,margin:'auto',padding:'12px 16px',display:'flex',alignItems:'center',justifyContent:'space-between',gap:12}}>
-        <a href="#top" style={{textDecoration:'none',color:'#0A0A0A',fontWeight:900,fontSize:22,whiteSpace:'nowrap'}}>KVRAT<span style={{color:'#FF6B00'}}>.ai</span><small style={{display:'block',fontSize:11,fontWeight:600,color:'#60656F'}}>منظومة أعمال مترابطة</small></a>
-        <a href="/academy" style={{background:'#0A0A0A',color:'#fff',textDecoration:'none',padding:'10px 16px',borderRadius:20,fontWeight:800,fontSize:14,whiteSpace:'nowrap'}}>ادخل الأكاديمية ←</a>
-      </div>
-      <div style={{maxWidth:1200,margin:'auto',padding:'0 16px 12px',display:'flex',gap:8,justifyContent:'center'}}>
-        <a href="#register" style={{background:'#FF6B00',color:'#fff',textDecoration:'none',padding:'10px 16px',borderRadius:20,fontWeight:800,fontSize:14,whiteSpace:'nowrap'}}>انضم كمورد ←</a>
-      </div>
-    </header>
+      
     <section className="hero">
       <div className="hero-copy">
         <span className="eyebrow"><i/>تحت إشراف وإدارة K.V.R الدولية</span>
